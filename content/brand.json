@@ -6,5 +6,8 @@
   "sidebarText": "#FFFFFF",
   "font": "Montserrat",
   "logo": "",
-  "logoNegative": ""
+  "logoNegative": "",
+  "homeBg": "colore",
+  "secondary": "#5ac0cc",
+  "coverStyle": "pieno"
 }
