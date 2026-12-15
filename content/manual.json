@@ -442,33 +442,6 @@
     ]
   },
   {
-    "letter": "D",
-    "title": "Comunicazioni",
-    "intro": "",
-    "tavole": [
-      {
-        "title": "Calendario",
-        "text": "Esempio di realizzazione.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Social media",
-        "text": "Template per i post.",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      }
-    ]
-  },
-  {
     "letter": "E",
     "title": "Marcature",
     "intro": "",
