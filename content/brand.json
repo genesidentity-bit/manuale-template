@@ -1,13 +1,13 @@
 {
   "name": "Brand",
   "title": "manuale di identità visiva",
-  "primary": "#CF102D",
-  "sidebar": "#ebebeb",
+  "primary": "#0042aa",
+  "sidebar": "#00c7fc",
   "sidebarText": "#000000",
   "font": "Montserrat",
   "logo": "",
   "logoNegative": "",
-  "homeBg": "colore",
-  "secondary": "",
+  "homeBg": "bianco",
+  "secondary": "#00a3d7",
   "coverStyle": "pieno"
 }
