@@ -7,17 +7,7 @@
       {
         "title": "Nuova tavola",
         "text": "",
-        "image": "",
-        "download": "",
-        "background": "bianco",
-        "specs": [],
-        "colors": [],
-        "font": ""
-      },
-      {
-        "title": "Nuova tavola",
-        "text": "",
-        "image": "",
+        "image": "uploads/epigrafe-tratto-nero-payoff.png",
         "download": "",
         "background": "bianco",
         "specs": [],
@@ -36,12 +26,6 @@
     "letter": "C",
     "title": "Corporate brand",
     "intro": "Tutte le misure sono in millimetri, i corpi in punti.",
-    "tavole": []
-  },
-  {
-    "letter": "E",
-    "title": "Marcature",
-    "intro": "",
     "tavole": []
   },
   {
